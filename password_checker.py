@@ -44,7 +44,10 @@ print("\nPassword Score:", score, "/ 5")
 
 if score <= 2:
     print("Password Strength: Weak")
+    print("Recommendation: Use a longer and more varied password.")
 elif score <= 4:
     print("Password Strength: Medium")
+    print("Recommendation: Add more character variety.")
 else:
     print("Password Strength: Strong")
+    print("Good! All five basic checks passed.")
