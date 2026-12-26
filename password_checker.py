@@ -4,6 +4,9 @@ print("   PASSWORD STRENGTH CHECKER")
 print("================================")
 
 password = input("Enter your password: ")
+if not password:
+    print("Error: Password cannot be empty!")
+    raise SystemExit
 
 print("Password length:", len(password))
 
